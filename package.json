@@ -4,7 +4,9 @@
   "packageManager": "pnpm@9.15.9",
   "scripts": {
     "test": "playwright test",
+    "test:headed": "playwright test --headed",
     "test:ui": "playwright test --ui",
+    "report:open": "playwright show-report",
     "codegen": "playwright codegen https://demo.playwright.dev/todomvc/"
   },
   "devDependencies": {
